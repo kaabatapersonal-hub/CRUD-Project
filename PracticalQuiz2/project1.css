@@ -1,0 +1,126 @@
+/* general styling */
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+/* styles for body */
+body {
+  background: #f2f2f2;
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+/* styles for contianers */
+.container {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  width: 100%;
+  max-width: 400px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+/* styles for registration form */
+.registration-form h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+/* styles for input-groups */
+.input-group {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  padding: 8px;
+  background: #f9f9f9;
+}
+/* styles for i */
+.input-group i {
+  margin-right: 10px;
+  color: #333;
+}
+/* styles for input groups and select */
+.input-group input,
+.input-group select {
+  border: none;
+  background: transparent;
+  outline: none;
+  width: 100%;
+  padding: 8px;
+}
+/* styles for name fields */
+.name-fields {
+  display: flex;
+  gap: 10px;
+}
+/* styles for radios */
+.gender {
+margin-bottom: 15px;
+margin-right: 5px;
+}
+/* styles for checkboxes */
+.checkboxes {
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+/* styles for buttons */
+button {
+  width: 100%;
+  padding: 10px;
+  background: #f4a624;
+  border: none;
+  color: white;
+  font-size: 16px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+/* a hover */
+button:hover {
+  background: #d98e1e;
+}
+.user-table {
+  width: 100%;
+  border-collapse: separate; /* Use separate to allow spacing between cells */
+  border: 2px solid #ccc; /* Outer border around the table */
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+/* Table header */
+.user-table thead {
+  background-color: #f1f1f1;
+}
+
+.user-table th, .user-table td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #ccc; /* Horizontal line between rows */
+  border-right: 1px solid #ccc;  /* Vertical line between columns */
+}
+
+.user-table th:last-child,
+.user-table td:last-child {
+  border-right: none; /* Remove right border from last column */
+}
+
+/* Last row shouldn't have a bottom border */
+.user-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* Add rounded corners at top and bottom */
+.user-table thead th:first-child {
+  border-top-left-radius: 8px;
+}
+
+.user-table thead th:last-child {
+  border-top-right-radius: 8px;
+}
+
+.user-table tbody tr:last-child td:first-child {
+  border-bottom-left-radius: 8px;
+}
+
+.user-table tbody tr:last-child td:last-child {
+  border-bottom-right-radius: 8px;
+}
